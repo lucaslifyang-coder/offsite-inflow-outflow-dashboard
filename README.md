@@ -4,6 +4,14 @@
 
 取价和去重复用根目录的 `build_bottle_dashboard.py`。成品 HTML 含业务汇总数，不进本仓库。
 
+## 界面
+
+数字已打码。左图三年总览（消耗 / 流入 / 流出分列），右图产品规格对比。
+
+![三年总览](screenshots/overview.png)
+
+![产品规格](screenshots/sku.png)
+
 ## 目录
 
 ```text
